@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #0A0A0B;
+  --color-foreground: #FAFAFA;
+  
+  /* Lumière Showroom Color Palette */
+  --color-lumiere-void: #050506;
+  --color-lumiere-bg: #0A0A0B;
+  --color-lumiere-surface: #111113;
+  --color-lumiere-elevated: #1A1A1D;
+  --color-lumiere-border: #2A2A2E;
+  
+  --color-lumiere-gold: #C9A962;
+  --color-lumiere-gold-light: #E5D4A1;
+  --color-lumiere-gold-muted: #8B7355;
+  --color-lumiere-gold-glow: rgba(201, 169, 98, 0.15);
+  
+  --color-lumiere-text: #FAFAFA;
+  --color-lumiere-text-soft: #E4E4E7;
+  --color-lumiere-text-muted: #A1A1AA;
+  --color-lumiere-text-subtle: #52525B;
+  
+  --color-lumiere-sapphire: #2563EB;
+  --color-lumiere-emerald: #059669;
+  --color-lumiere-ruby: #DC2626;
+  --color-lumiere-pearl: #F5F5F4;
+  
+  /* Utility colors */
+  --color-lumiere-success: #22C55E;
+  --color-lumiere-error: #EF4444;
+  --color-lumiere-warning: #F59E0B;
+  --color-lumiere-info: #3B82F6;
+}
+
+:root {
+  --color-lumiere-void: #050506;
+  --color-lumiere-bg: #0A0A0B;
+  --color-lumiere-surface: #111113;
+  --color-lumiere-elevated: #1A1A1D;
+  --color-lumiere-border: #2A2A2E;
+  
+  --color-lumiere-gold: #C9A962;
+  --color-lumiere-gold-light: #E5D4A1;
+  --color-lumiere-gold-muted: #8B7355;
+  --color-lumiere-gold-glow: rgba(201, 169, 98, 0.15);
+  
+  --color-lumiere-text: #FAFAFA;
+  --color-lumiere-text-soft: #E4E4E7;
+  --color-lumiere-text-muted: #A1A1AA;
+  --color-lumiere-text-subtle: #52525B;
+  
+  --color-lumiere-sapphire: #2563EB;
+  --color-lumiere-emerald: #059669;
+  --color-lumiere-ruby: #DC2626;
+  --color-lumiere-pearl: #F5F5F4;
+  
+  /* Utility colors */
+  --color-lumiere-success: #22C55E;
+  --color-lumiere-error: #EF4444;
+  --color-lumiere-warning: #F59E0B;
+  --color-lumiere-info: #3B82F6;
+}
+
+body {
+  background: var(--color-lumiere-bg);
+  color: var(--color-lumiere-text);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
